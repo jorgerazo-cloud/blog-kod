@@ -1,0 +1,37 @@
+# Blog KÖD
+
+> Blog de KÖD con noticias y análisis en español sobre inteligencia artificial, tecnología, negocios y marketing digital. Cada artículo resume una noticia del sector, explica qué significa para usuarios y empresas en México y, en muchos casos, enlaza la fuente original.
+
+Los artículos están firmados por Jorge Razo, Director de KÖD. Son piezas cortas (de unos 2 minutos de lectura) organizadas por temas como IA, negocios, seguridad, regulación, futuro del trabajo y herramientas. El blog pertenece a KÖD, firma que construye sistemas de ventas con IA (https://www.wearekod.com/).
+
+## Blog
+- [Inicio del blog](https://blog.wearekod.com/): portada con los artículos más recientes y las secciones por tema.
+- [Archivo de artículos](https://blog.wearekod.com/blog/): lista completa de artículos publicados, del más reciente al más antiguo.
+
+## Artículos destacados
+- [Meta lanzó su IA más importante del año y se puso a pelear con OpenAI y Google](https://blog.wearekod.com/blog/2026-04-15-meta-muse-spark-ia-reestructura-enfrentamiento/): el nuevo modelo de Meta con modo instantáneo y modo reflexión, y qué cambia para usuarios, creadores y empresas en México.
+- [La IA no está eliminando empleos, los está fragmentando en tareas peor pagadas](https://blog.wearekod.com/blog/ia-no-elimina-empleos-los-fragmenta/): el concepto de "job unbundling", cómo afecta al trabajo remoto y al nearshoring en México y qué hacer al respecto.
+- [80% de Empresas No Ven Ganancias de Productividad con IA: El Estudio que Nadie Quiere Ver](https://blog.wearekod.com/blog/80-empresas-no-ven-productividad-ia/): estudio sobre la distancia entre adoptar IA y ver mejoras de productividad en las empresas.
+- [Empleados tienen tanto miedo de la IA que se niegan a usarla, y las empresas no entienden por qué](https://blog.wearekod.com/blog/empleados-miedo-adoptar-ia-forrester/): resistencia de los equipos a adoptar herramientas de IA.
+- [Estudio revela: la IA hace que empleados trabajen más duro, más rápido y con menos descansos](https://blog.wearekod.com/blog/estudio-ia-empleados-trabajan-mas-rapido-menos-descansos/): efectos de la IA en la carga de trabajo diaria.
+- ["No ofrecer un servicio de IA ya no es una opción" - CEO de Docusign](https://blog.wearekod.com/blog/ia-no-es-opcional-ceo-docusign/): postura de una empresa de software sobre integrar IA en sus servicios.
+- [Cloudflare Ahora Convierte tu Sitio Web en Comida Rápida para Agentes de IA](https://blog.wearekod.com/blog/cloudflare-markdown-agentes-ia-crawlers/): función que sirve el contenido de un sitio en Markdown para agentes de IA y sus implicaciones para el SEO.
+- [Cloudflare y GoDaddy se unen para dar a publishers el control que Big Tech les quitó (y que ahora la IA amenaza con destruir)](https://blog.wearekod.com/blog/cloudflare-godaddy-publishers-control-ai-bots-abril-2026/): control de los sitios web sobre los bots de IA que leen su contenido.
+- [Semantic Ablation: Por Qué la Escritura de IA es Tan Genérica, Aburrida y Peligrosa](https://blog.wearekod.com/blog/semantic-ablation-escritura-ia-generica-peligrosa/): por qué los textos generados con IA tienden a sonar genéricos.
+- [MIT Revela: La Mayoría de los Agentes de IA Operan Sin Reglas Ni Transparencia](https://blog.wearekod.com/blog/mit-ai-agent-index-agentes-sin-reglas/): índice del MIT sobre la falta de reglas y transparencia en agentes de IA.
+- [Pionero de IA advierte: "Nunca confíes en un LLM que corre solo"](https://blog.wearekod.com/blog/vishal-sikka-llms-necesitan-companeros-verificacion/): la importancia de verificar lo que producen los modelos de lenguaje.
+- [Linux Foundation crea estándar para que los agentes de IA puedan pagar](https://blog.wearekod.com/blog/linux-foundation-x402-pagos-agentes-ia/): estándar abierto para pagos hechos por agentes de IA.
+- [Los LLMs están matando la privacidad (y ya es demasiado tarde)](https://blog.wearekod.com/blog/llms-privacidad-datos-personales-riesgo/): riesgos de privacidad y datos personales en los modelos de lenguaje.
+- [Las Contraseñas Generadas por IA No Son Seguras: Se Crackean en Horas](https://blog.wearekod.com/blog/passwords-generadas-ia-no-seguras/): por qué no conviene usar IA para generar contraseñas.
+- [60+ Reguladores Globales Advierten: Las Imágenes IA No Escapan a las Leyes de Privacidad](https://blog.wearekod.com/blog/reguladores-globales-imagenes-ia-privacidad/): postura de autoridades de privacidad sobre imágenes generadas con IA.
+- [India ordena eliminar deepfakes en 3 horas o enfrentar sanciones](https://blog.wearekod.com/blog/india-deepfakes-3-horas-eliminar-redes-sociales/): regulación de deepfakes en redes sociales.
+- [Miles de personas venden su identidad para entrenar IA: llamadas, textos y hasta su rostro](https://blog.wearekod.com/blog/miles-personas-venden-identidad-entrenar-ia/): el mercado de datos personales para entrenar modelos.
+- [Reddit lanza sistema para verificar y etiquetar bots en la plataforma](https://blog.wearekod.com/blog/reddit-verificacion-bots-sistema-etiquetas/): etiquetado de cuentas automatizadas en redes sociales.
+- [Google lanzó una app de dictado con IA que funciona offline y es completamente gratis](https://blog.wearekod.com/blog/google-ai-edge-eloquent-dictado-gratis-offline-abril-2026/): herramienta de dictado que funciona sin conexión.
+- [Microsoft Advierte: La IA Está Destruyendo los Empleos Junior de Programación](https://blog.wearekod.com/blog/microsoft-ia-empleos-junior-programacion/): impacto de la IA en los puestos de entrada en programación.
+
+## Optional
+- [KÖD](https://www.wearekod.com/): sitio principal de la firma que publica el blog.
+- [Instagram de KÖD](https://instagram.com/wearekod): cuenta oficial.
+- [X de KÖD](https://twitter.com/wearekod): cuenta oficial.
+- [TikTok de KÖD](https://tiktok.com/@wearekod): cuenta oficial.
